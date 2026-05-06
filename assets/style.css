@@ -695,3 +695,73 @@ ul  { list-style: none; padding: 0; margin: 0; }
   color: var(--clr-text-body);
   margin-bottom: 24px;
 }
+/* ================================================================
+   CTA BANNER (Is someone spying…)
+   ================================================================ */
+.cta-banner {
+  background: var(--clr-blue-banner);
+  padding: 64px 0;
+  text-align: center;
+}
+
+.cta-banner-eyebrow {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: rgba(255,255,255,.75);
+  margin-bottom: 14px;
+}
+
+.cta-banner-title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.5rem, 4vw, 2.25rem);
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 14px;
+}
+
+.cta-banner-sub {
+  font-size: 1rem;
+  color: rgba(255,255,255,.8);
+  margin-bottom: 36px;
+}
+
+.cta-banner-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  justify-content: center;
+}
+
+.btn-certo-banner-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--clr-accent);
+  color: var(--clr-primary) !important;
+  font-family: var(--font-heading);
+  font-size: 0.875rem;
+  font-weight: 700;
+  padding: 12px 24px;
+  border-radius: var(--radius-btn);
+  border: 2px solid var(--clr-accent);
+  transition: background var(--trans), transform var(--trans);
+  white-space: nowrap;
+}
+.btn-certo-banner-primary:hover { background: var(--clr-accent-dark); transform: translateY(-1px); }
+
+.btn-certo-banner-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  color: #fff !important;
+  font-family: var(--font-heading);
+  font-size: 0.875rem;
+  font-weight: 700;
+  padding: 12px 24px;
+  border-radius: var(--radius-btn);
+  border: 2px solid #fff;
+  transition: background var(--trans), transform var(--trans);
+  white-space: nowrap;
+}
+.btn-certo-banner-outline:hover { background: rgba(255,255,255,.1); transform: translateY(-1px); }
