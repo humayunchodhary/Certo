@@ -659,4 +659,39 @@ ul  { list-style: none; padding: 0; margin: 0; }
   justify-content: center;
   margin-top: 36px;
 }
+/* ================================================================
+   INFO CARDS ROW (Read our story / Help Center)
+   ================================================================ */
+.info-cards-section {
+  padding: 48px 0;
+  background: #fff;
+}
 
+.info-card {
+  border-radius: var(--radius-card);
+  padding: 36px 32px;
+  height: 100%;
+}
+
+.info-card-yellow {
+  background: var(--clr-accent);
+}
+
+.info-card-grey {
+  background: var(--clr-light-bg);
+  border: 1px solid var(--clr-border);
+}
+
+.info-card-title {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--clr-primary);
+  margin-bottom: 10px;
+}
+
+.info-card-text {
+  font-size: 0.875rem;
+  color: var(--clr-text-body);
+  margin-bottom: 24px;
+}
