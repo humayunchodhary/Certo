@@ -525,3 +525,57 @@ ul  { list-style: none; padding: 0; margin: 0; }
   height: 22px;
   width: auto;
 }
+
+/* ================================================================
+   ABOUT / MISSION SECTION
+   ================================================================ */
+.mission-section {
+  padding: var(--section-pad-y) 0;
+  background: #fff;
+}
+
+.mission-title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.5rem, 3.5vw, 2.25rem);
+  font-weight: 800;
+  color: var(--clr-primary);
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.mission-text {
+  font-size: 1rem;
+  color: var(--clr-text-body);
+  max-width: 440px;
+  margin-bottom: 32px;
+  line-height: 1.7;
+}
+
+.mission-image-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mission-img-circle {
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 16px 48px rgba(0,0,0,.12);
+}
+
+/* Person placeholder */
+.person-circle-placeholder {
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #fef3d0 0%, #fde8a0 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  box-shadow: 0 16px 48px rgba(0,0,0,.10);
+}
+.person-circle-placeholder svg { width: 60%; height: 60%; opacity: .5; }
+
