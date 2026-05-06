@@ -420,3 +420,66 @@ ul  { list-style: none; padding: 0; margin: 0; }
 }
 
 .hero-btns { display: flex; flex-wrap: wrap; gap: 14px; }
+
+
+/* ================================================================
+   REVIEWS / TESTIMONIALS BAND
+   ================================================================ */
+.reviews-band {
+  background: var(--clr-accent);
+  padding: 52px 0;
+  overflow: hidden;
+}
+
+.reviews-band-title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.35rem, 3vw, 1.85rem);
+  font-weight: 800;
+  color: var(--clr-primary);
+  margin-bottom: 36px;
+}
+
+.reviews-track {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.reviews-track::-webkit-scrollbar { display: none; }
+
+.review-card {
+  background: #fff;
+  border-radius: var(--radius-card);
+  padding: 24px;
+  min-width: 260px;
+  max-width: 280px;
+  flex-shrink: 0;
+  box-shadow: 0 2px 12px rgba(0,0,0,.06);
+}
+
+.review-stars { display: flex; gap: 3px; margin-bottom: 10px; }
+.review-stars span {
+  color: var(--clr-star);
+  font-size: 1rem;
+}
+
+.review-text {
+  font-size: 0.825rem;
+  color: var(--clr-text-body);
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.review-author {
+  font-family: var(--font-heading);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--clr-primary);
+}
+.review-source {
+  font-size: 0.75rem;
+  color: var(--clr-text-muted);
+  margin-top: 2px;
+}
