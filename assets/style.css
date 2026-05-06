@@ -350,3 +350,73 @@ ul  { list-style: none; padding: 0; margin: 0; }
 
 .hero-btns { display: flex; flex-wrap: wrap; gap: 14px; }
 
+/* ================================================================
+   BUTTONS
+   ================================================================ */
+.btn-certo-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--clr-accent);
+  color: var(--clr-primary) !important;
+  font-family: var(--font-heading);
+  font-size: 0.875rem;
+  font-weight: 700;
+  padding: 12px 24px;
+  border-radius: var(--radius-btn);
+  border: 2px solid var(--clr-accent);
+  transition: background var(--trans), transform var(--trans), box-shadow var(--trans);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.btn-certo-primary:hover {
+  background: var(--clr-accent-dark);
+  border-color: var(--clr-accent-dark);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(245,166,35,.35);
+}
+
+.btn-certo-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  color: var(--clr-primary) !important;
+  font-family: var(--font-heading);
+  font-size: 0.875rem;
+  font-weight: 700;
+  padding: 12px 24px;
+  border-radius: var(--radius-btn);
+  border: 2px solid var(--clr-primary);
+  transition: background var(--trans), color var(--trans), transform var(--trans);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.btn-certo-outline:hover {
+  background: var(--clr-primary);
+  color: #fff !important;
+  transform: translateY(-1px);
+}
+
+.btn-certo-white {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #fff;
+  color: var(--clr-primary) !important;
+  font-family: var(--font-heading);
+  font-size: 0.875rem;
+  font-weight: 700;
+  padding: 12px 24px;
+  border-radius: var(--radius-btn);
+  border: 2px solid #fff;
+  transition: background var(--trans), transform var(--trans);
+}
+.btn-certo-white:hover { background: #f0f0f0; transform: translateY(-1px); }
+
+.btn-arrow::after {
+  content: '→';
+  font-size: 1rem;
+}
+
+.hero-btns { display: flex; flex-wrap: wrap; gap: 14px; }
