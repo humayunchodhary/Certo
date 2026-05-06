@@ -155,6 +155,7 @@ ul  { list-style: none; padding: 0; margin: 0; }
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%231a1a2e' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
 }
 
+
 /* ================================================================
    HERO SECTION
    ================================================================ */
@@ -279,76 +280,6 @@ ul  { list-style: none; padding: 0; margin: 0; }
     display: none;
   }
 }
-/* ================================================================
-   BUTTONS
-   ================================================================ */
-.btn-certo-primary {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  background: var(--clr-accent);
-  color: var(--clr-primary) !important;
-  font-family: var(--font-heading);
-  font-size: 0.875rem;
-  font-weight: 700;
-  padding: 12px 24px;
-  border-radius: var(--radius-btn);
-  border: 2px solid var(--clr-accent);
-  transition: background var(--trans), transform var(--trans), box-shadow var(--trans);
-  cursor: pointer;
-  white-space: nowrap;
-}
-.btn-certo-primary:hover {
-  background: var(--clr-accent-dark);
-  border-color: var(--clr-accent-dark);
-  transform: translateY(-1px);
-  box-shadow: 0 6px 18px rgba(245,166,35,.35);
-}
-
-.btn-certo-outline {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  background: transparent;
-  color: var(--clr-primary) !important;
-  font-family: var(--font-heading);
-  font-size: 0.875rem;
-  font-weight: 700;
-  padding: 12px 24px;
-  border-radius: var(--radius-btn);
-  border: 2px solid var(--clr-primary);
-  transition: background var(--trans), color var(--trans), transform var(--trans);
-  cursor: pointer;
-  white-space: nowrap;
-}
-.btn-certo-outline:hover {
-  background: var(--clr-primary);
-  color: #fff !important;
-  transform: translateY(-1px);
-}
-
-.btn-certo-white {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  background: #fff;
-  color: var(--clr-primary) !important;
-  font-family: var(--font-heading);
-  font-size: 0.875rem;
-  font-weight: 700;
-  padding: 12px 24px;
-  border-radius: var(--radius-btn);
-  border: 2px solid #fff;
-  transition: background var(--trans), transform var(--trans);
-}
-.btn-certo-white:hover { background: #f0f0f0; transform: translateY(-1px); }
-
-.btn-arrow::after {
-  content: '→';
-  font-size: 1rem;
-}
-
-.hero-btns { display: flex; flex-wrap: wrap; gap: 14px; }
 
 /* ================================================================
    BUTTONS
@@ -483,6 +414,8 @@ ul  { list-style: none; padding: 0; margin: 0; }
   color: var(--clr-text-muted);
   margin-top: 2px;
 }
+
+
 /* ================================================================
    FEATURED IN SECTION
    ================================================================ */
@@ -525,6 +458,7 @@ ul  { list-style: none; padding: 0; margin: 0; }
   height: 22px;
   width: auto;
 }
+
 
 /* ================================================================
    ABOUT / MISSION SECTION
@@ -578,6 +512,8 @@ ul  { list-style: none; padding: 0; margin: 0; }
   box-shadow: 0 16px 48px rgba(0,0,0,.10);
 }
 .person-circle-placeholder svg { width: 60%; height: 60%; opacity: .5; }
+
+
 /* ================================================================
    FEATURES SECTION
    ================================================================ */
@@ -659,6 +595,8 @@ ul  { list-style: none; padding: 0; margin: 0; }
   justify-content: center;
   margin-top: 36px;
 }
+
+
 /* ================================================================
    INFO CARDS ROW (Read our story / Help Center)
    ================================================================ */
@@ -695,6 +633,8 @@ ul  { list-style: none; padding: 0; margin: 0; }
   color: var(--clr-text-body);
   margin-bottom: 24px;
 }
+
+
 /* ================================================================
    CTA BANNER (Is someone spying…)
    ================================================================ */
@@ -765,6 +705,8 @@ ul  { list-style: none; padding: 0; margin: 0; }
   white-space: nowrap;
 }
 .btn-certo-banner-outline:hover { background: rgba(255,255,255,.1); transform: translateY(-1px); }
+
+
 /* ================================================================
    INSIGHTS / BLOG SECTION
    ================================================================ */
@@ -1055,6 +997,8 @@ ul  { list-style: none; padding: 0; margin: 0; }
   color: rgba(255,255,255,.3);
   line-height: 1.7;
 }
+
+
 /* ================================================================
    RESPONSIVE
    ================================================================ */
@@ -1111,7 +1055,7 @@ ul  { list-style: none; padding: 0; margin: 0; }
   .footer-brand-tagline { font-size: 1.2rem; }
 }
 
-/* Small Mobile (≤ 400px) ────────────────────────────────── */
+/* ── Small Mobile (≤ 400px) ────────────────────────────────── */
 @media (max-width: 400px) {
   .hero-title { font-size: 1.65rem; }
   .btn-certo-primary,
