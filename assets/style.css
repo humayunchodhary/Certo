@@ -1055,3 +1055,60 @@ ul  { list-style: none; padding: 0; margin: 0; }
   color: rgba(255,255,255,.3);
   line-height: 1.7;
 }
+/* ================================================================
+   RESPONSIVE
+   ================================================================ */
+
+/* ── Tablet (≤ 991px) ────────────────────────────────────────── */
+@media (max-width: 991.98px) {
+  :root { --section-pad-y: 52px; }
+
+  .hero-section { padding: 52px 0 40px; }
+  .hero-section::before { width: 100%; clip-path: none; opacity: .35; }
+  .hero-title { font-size: 2rem; }
+
+  .person-circle-placeholder { width: 260px; height: 260px; }
+  .mission-img-circle { width: 260px; height: 260px; }
+
+  .features-card { padding: 28px 20px; }
+
+  .cta-banner { padding: 52px 0; }
+
+  .footer-badges { justify-content: flex-start; }
+}
+
+/* ── Mobile (≤ 767px) ─────────────────────────────────────── */
+@media (max-width: 767.98px) {
+  :root { --section-pad-y: 44px; }
+
+  .hero-section { padding: 40px 0 32px; text-align: center; }
+  .hero-section::before { display: none; }
+  .hero-subtitle { max-width: 100%; }
+  .hero-btns { justify-content: center; }
+  .hero-image-wrap { margin-top: 36px; }
+  .phone-mockup-placeholder { width: 200px; height: 360px; }
+  .chat-bubble { right: 0; }
+
+  .reviews-band-title { text-align: center; }
+  .review-card { min-width: 230px; }
+
+  .featured-logos { justify-content: center; }
+
+  .mission-section { text-align: center; }
+  .mission-text { max-width: 100%; margin-left: auto; margin-right: auto; }
+  .mission-btns { justify-content: center; }
+  .mission-image-wrap { margin-top: 32px; }
+
+  .feature-item { padding: 14px 8px; }
+
+  .info-card { margin-bottom: 16px; }
+
+  .cta-banner-btns { flex-direction: column; align-items: center; }
+  .cta-banner-btns .btn-certo-banner-primary,
+  .cta-banner-btns .btn-certo-banner-outline { width: 100%; max-width: 280px; justify-content: center; }
+
+  .footer-badges { justify-content: flex-start; }
+  .footer-brand-tagline { font-size: 1.2rem; }
+}
+
+/* ── Small Mobile
