@@ -852,3 +852,206 @@ ul  { list-style: none; padding: 0; margin: 0; }
   text-align: center;
   margin-top: 44px;
 }
+
+
+/* ================================================================
+   FOOTER
+   ================================================================ */
+.certo-footer {
+  background: var(--clr-footer-bg);
+  padding: 60px 0 32px;
+  color: rgba(255,255,255,.75);
+}
+
+.footer-brand-tagline {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.2;
+  margin-bottom: 24px;
+}
+
+.footer-badge-img {
+  width: 300px;
+  height: 100%;
+  object-fit: contain;
+}
+.footer-social {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+
+.social-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255,255,255,.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255,255,255,.7);
+  font-size: 0.8rem;
+  transition: border-color var(--trans), color var(--trans);
+}
+.social-icon:hover { border-color: #fff; color: #fff; }
+
+.footer-legal-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+.footer-legal-links a {
+  font-size: 0.8rem;
+  color: rgba(255,255,255,.55);
+  transition: color var(--trans);
+}
+.footer-legal-links a:hover { color: #fff; }
+
+.footer-copyright {
+  font-size: 0.75rem;
+  color: rgba(255,255,255,.4);
+  line-height: 1.6;
+}
+
+.footer-nav-heading {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.footer-nav-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.footer-nav-links li a {
+  font-size: 0.875rem;
+  color: rgba(255,255,255,.65);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: color var(--trans), gap var(--trans);
+}
+.footer-nav-links li a::before { content: '→'; font-size: 0.75rem; }
+.footer-nav-links li a:hover  { color: #fff; gap: 12px; }
+
+/* Newsletter card */
+.newsletter-card {
+  background: var(--clr-accent);
+  border-radius: var(--radius-card);
+  padding: 32px 28px;
+  height: fit-content;
+}
+
+.newsletter-title {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--clr-primary);
+  margin-bottom: 10px;
+}
+.newsletter-text {
+  font-size: 0.8125rem;
+  color: var(--clr-text-body);
+  margin-bottom: 18px;
+  line-height: 1.6;
+}
+.newsletter-discount { font-weight: 700; }
+
+.newsletter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.newsletter-input {
+  width: 100%;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 1.5px solid rgba(0,0,0,.15);
+  font-size: 0.875rem;
+  font-family: var(--font-body);
+  background: #fff;
+  outline: none;
+  transition: border-color var(--trans);
+}
+.newsletter-input:focus { border-color: var(--clr-primary); }
+
+.btn-newsletter {
+  background: var(--clr-primary);
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-family: var(--font-heading);
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background var(--trans);
+  width: 100%;
+}
+.btn-newsletter:hover { background: #0f0f20; }
+
+/* Footer badges */
+.footer-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+  justify-content: flex-end;
+}
+.footer-badge {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: rgba(255,255,255,.1);
+  border: 1px solid rgba(255,255,255,.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.55rem;
+  color: rgba(255,255,255,.7);
+  text-align: center;
+  line-height: 1.3;
+  padding: 6px;
+}
+
+.footer-coalition {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 28px;
+  font-size: 0.75rem;
+  color: rgba(255,255,255,.45);
+}
+.coalition-badge {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,.2);
+  background: rgba(255,255,255,.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.5rem;
+  color: rgba(255,255,255,.6);
+  text-align: center;
+  padding: 6px;
+  flex-shrink: 0;
+}
+
+.footer-divider {
+  border-color: rgba(255,255,255,.1);
+  margin: 28px 0 20px;
+}
+
+.footer-bottom-note {
+  font-size: 0.7rem;
+  color: rgba(255,255,255,.3);
+  line-height: 1.7;
+}
