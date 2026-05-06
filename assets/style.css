@@ -765,3 +765,90 @@ ul  { list-style: none; padding: 0; margin: 0; }
   white-space: nowrap;
 }
 .btn-certo-banner-outline:hover { background: rgba(255,255,255,.1); transform: translateY(-1px); }
+/* ================================================================
+   INSIGHTS / BLOG SECTION
+   ================================================================ */
+.insights-section {
+  padding: var(--section-pad-y) 0;
+  background: #fff;
+}
+
+.insights-section-title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.6rem, 3.5vw, 2.25rem);
+  font-weight: 800;
+  color: var(--clr-primary);
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.insight-card {
+  background: #fff;
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  box-shadow: 0 2px 14px rgba(0,0,0,.07);
+  height: 100%;
+  transition: transform var(--trans), box-shadow var(--trans);
+}
+.insight-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(0,0,0,.12);
+}
+
+.insight-card-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* Image placeholder */
+.insight-img-placeholder {
+  width: 100%;
+  height: 180px;
+  background: linear-gradient(135deg, #e0e7ff 0%, #c7d2fe 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.insight-img-placeholder.green  { background: linear-gradient(135deg, #d1fae5 0%, #6ee7b7 100%); }
+.insight-img-placeholder.blue   { background: linear-gradient(135deg, #dbeafe 0%, #93c5fd 100%); }
+.insight-img-placeholder img    { width: 100%; height: 100%; object-fit: cover; }
+
+.insight-tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  font-family: var(--font-heading);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  padding: 4px 12px;
+  border-radius: 20px;
+  color: #fff;
+}
+.tag-expertise { background: var(--clr-tag-expertise); }
+.tag-guide     { background: var(--clr-tag-guide); }
+
+.insight-card-body { padding: 20px; }
+
+.insight-card-title {
+  font-family: var(--font-heading);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--clr-primary);
+  line-height: 1.35;
+  margin-bottom: 10px;
+}
+
+.insight-card-excerpt {
+  font-size: 0.8125rem;
+  color: var(--clr-text-muted);
+  line-height: 1.6;
+}
+
+.insights-cta-wrap {
+  text-align: center;
+  margin-top: 44px;
+}
